@@ -1,6 +1,6 @@
 cask "tailrove" do
-  version "1.10.3"
-  sha256 "0cb83464a2a212c64bce14e18245e2a1798822a1c1b818453fbfa0ef8bff0812"
+  version "1.11.0"
+  sha256 "e659d19e300c8018c4ac3ae2c1cb406d863c2432f4d3912940bd803e2e189b11"
 
   url "https://downloads.tailrove.com/TailRove-#{version}.dmg"
   name "TailRove"
