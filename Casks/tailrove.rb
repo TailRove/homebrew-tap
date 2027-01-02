@@ -1,8 +1,8 @@
 cask "tailrove" do
-  version "1.11.0"
-  sha256 "e659d19e300c8018c4ac3ae2c1cb406d863c2432f4d3912940bd803e2e189b11"
+  version "1.12.0"
+  sha256 "fd43e335a8f087df141d7144d1102c4ddb0add25a1f2fff8fd49c6468b34bd9d"
 
-  url "https://downloads.tailrove.com/TailRove-#{version}.dmg"
+  url "https://github.com/TailRove/TailRove/releases/download/v#{version}/TailRove-#{version}-arm64-notarized.dmg"
   name "TailRove"
   desc "Remote desktop viewer for TailRemote"
   homepage "https://tailrove.com/"
